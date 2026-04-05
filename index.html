@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Lizzora - Premium footwear brand. Discover the perfect blend of premium craftsmanship and modern luxury."
+    />
+    <meta
+      name="keywords"
+      content="luxury shoes, premium footwear, leather shoes, Lizzora"
+    />
+    <meta name="author" content="Lizzora Official" />
+
+    <title>Lizzora | Premium Footwear</title>
+
+    <link rel="icon" type="image/png" href="/asset/images/favicon.png" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header
+      class="navbar"
+      id="navbar"
+      data-aos="fade-down"
+      data-aos-duration="1000"
+    >
+      <a href="#home" class="logo">
+        <img src="/asset/images/logo.webp" alt="Lizzora Logo" />
+      </a>
+
+      <nav class="nav-menu">
+        <ul id="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#features" class="nav-link">The Standard</a></li>
+          <li><a href="#craftsmanship" class="nav-link">Heritage</a></li>
+          <li><a href="#collection" class="nav-link">Collection</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#" class="action-icon"><i class="fas fa-search"></i></a>
+        <a href="#cart" class="action-icon cart-icon">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-badge">5</span>
+        </a>
+        <div class="hamburger" id="hamburger">
+          <i class="fas fa-bars"></i>
+        </div>
+      </div>
+    </header>
+
+    <section id="home" class="hero">
+      <video
+        autoplay
+        loop
+        muted
+        playsinline
+        class="hero-video"
+        poster="/asset/images/hero-bg.webp"
+      >
+        <source src="/asset/videos/hero-video.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content" data-aos="fade-up" data-aos-duration="1500">
+        <h1>Step Into Elegance</h1>
+        <p>
+          Discover the perfect blend of premium craftsmanship and modern luxury
+          in every step with Lizzora.
+        </p>
+        <a href="#collection" class="btn-gold">Explore Collection</a>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <h2 data-aos="fade-down">The Lizzora Standard</h2>
+      <div class="feature-cards">
+        <div class="card" data-aos="fade-up" data-aos-delay="100">
+          <i class="fas fa-gem card-icon"></i>
+          <h3>Premium Leather</h3>
+          <p>
+            Crafted from the finest genuine leather for maximum durability and a
+            flawless finish.
+          </p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="300">
+          <i class="fas fa-feather-alt card-icon"></i>
+          <h3>Ergonomic Comfort</h3>
+          <p>
+            Custom-fit insole design engineered to provide all-day comfort
+            without compromising style.
+          </p>
+        </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="500">
+          <i class="fas fa-chess-king card-icon"></i>
+          <h3>Exclusive Design</h3>
+          <p>
+            Timeless elegance and sophisticated silhouettes crafted for the
+            modern professional.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="craftsmanship" class="craftsmanship">
+      <div class="craft-container">
+        <div class="craft-img" data-aos="fade-right" data-aos-duration="1200">
+          <img
+            src="/asset/images/shoemaking-process.webp"
+            alt="Shoemaking process"
+          />
+        </div>
+        <div class="craft-text" data-aos="fade-left" data-aos-duration="1200">
+          <h2>The Art of <br /><span class="gold-text">Shoemaking</span></h2>
+          <p>
+            Every pair of Lizzora shoes is born from a meticulous 72-step
+            process. Our master artisans combine centuries-old traditional
+            techniques with modern innovation to create footwear that isn't just
+            worn, but experienced.
+          </p>
+          <p>
+            We source only the top 1% of full-grain leathers globally, ensuring
+            that your shoes age beautifully, telling your unique story with
+            every step.
+          </p>
+          <a
+            href="#"
+            class="btn-primary"
+            style="margin-top: 20px; display: inline-block"
+            >Discover Our Heritage</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <section id="collection" class="collection">
+      <h2 data-aos="fade-right">Our Exclusive Collection</h2>
+
+      <div class="swiper mySwiper" data-aos="zoom-in" data-aos-duration="1200">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="/asset/images/lizzora-loafer.webp" alt="Lizzora Loafer" />
+            <div class="slide-info">
+              <h3>Lizzora Loafer Gold</h3>
+              <p>$140.00</p>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <img src="/asset/images/lizzora-derby.webp" alt="Lizzora Derby" />
+            <div class="slide-info">
+              <h3>Lizzora Derby Black</h3>
+              <p>$185.00</p>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <img src="/asset/images/lizzora-oxford.webp" alt="Lizzora Oxford" />
+            <div class="slide-info">
+              <h3>Lizzora Oxford Classic</h3>
+              <p>$165.00</p>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <img
+              src="/asset/images/lizzora-sneaker.webp"
+              alt="Lizzora Sneaker"
+            />
+            <div class="slide-info">
+              <h3>Lizzora Sneaker Lux</h3>
+              <p>$125.00</p>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <img
+              src="/asset/images/lizzora-monk-strap.webp"
+              alt="Lizzora Monk Strap"
+            />
+            <div class="slide-info">
+              <h3>Lizzora Monk Strap</h3>
+              <p>$195.00</p>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      </div>
+    </section>
+
+    <section class="newsletter" data-aos="fade-up">
+      <h2>Join The Lizzora Society</h2>
+      <p>
+        Subscribe to receive 10% off your first order, exclusive offers, and
+        early access to new collections.
+      </p>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Enter your email address" required />
+        <button type="submit" class="btn-gold">Subscribe</button>
+      </form>
+    </section>
+
+    <footer data-aos="fade-up" data-aos-duration="1000">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <h2>LIZZORA</h2>
+          <p>Elevating quality and style from the very first step.</p>
+        </div>
+        <div class="footer-links">
+          <h3>Customer Care</h3>
+          <ul>
+            <li><a href="#">Size Guide</a></li>
+            <li><a href="#">Shipping & Returns</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h3>Follow Us</h3>
+          <div class="social-icons">
+            <a href="https://www.instagram.com/ngrchya_" target="_blank"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; 2026 Lizzora Official. All rights reserved. | Global Edition
+        </p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

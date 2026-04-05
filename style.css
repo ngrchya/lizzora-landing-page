@@ -385,7 +385,7 @@ section {
 
 .newsletter {
   text-align: center;
-  background: url("/asset/images/newsletter.webp") center/cover fixed;
+  background: url("./asset/images/newsletter.webp") center/cover fixed;
   position: relative;
 }
 .newsletter::before {
